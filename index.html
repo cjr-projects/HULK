@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Team HULK · Roster</title>
+<style>
+  :root {
+    --hulk-green: #1f7a3a;
+    --hulk-green-dark: #155a2a;
+    --white: #ffffff;
+    --ink: #0e1f15;
+    --soft: #eaf3ec;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--white);
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 24px 20px 48px;
+  }
+  header {
+    background: var(--hulk-green);
+    color: var(--white);
+    padding: 28px 20px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 24px;
+  }
+  header .team {
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    opacity: 0.85;
+  }
+  header h1 {
+    font-size: 56px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    line-height: 1;
+    margin: 6px 0 8px;
+  }
+  header .sub {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    opacity: 0.9;
+  }
+  h2 {
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--hulk-green-dark);
+    border-bottom: 3px solid var(--hulk-green);
+    padding-bottom: 6px;
+    margin: 28px 0 12px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 16px;
+  }
+  thead th {
+    background: var(--hulk-green);
+    color: var(--white);
+    text-align: left;
+    padding: 10px 12px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+  }
+  thead th.num { text-align: center; width: 70px; }
+  tbody td {
+    padding: 12px;
+    border-bottom: 1px solid var(--soft);
+    font-weight: 600;
+  }
+  tbody tr:nth-child(even) td { background: var(--soft); }
+  tbody td.num {
+    text-align: center;
+    font-weight: 900;
+    font-size: 20px;
+    color: var(--hulk-green-dark);
+    width: 70px;
+  }
+  tbody td.parent { color: #4a5a4f; font-weight: 500; }
+  .coaches {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px 16px;
+  }
+  .coach {
+    padding: 10px 12px;
+    background: var(--soft);
+    border-left: 4px solid var(--hulk-green);
+    font-weight: 600;
+  }
+  .coach .role {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: var(--hulk-green-dark);
+    margin-right: 8px;
+  }
+  .rink {
+    background: var(--hulk-green-dark);
+    color: var(--white);
+    padding: 18px 20px;
+    border-radius: 12px;
+    margin-top: 24px;
+    text-align: center;
+  }
+  .rink .label {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    opacity: 0.85;
+  }
+  .rink .name {
+    font-size: 20px;
+    font-weight: 900;
+    margin: 4px 0 2px;
+  }
+  .rink .addr { font-size: 14px; font-weight: 500; opacity: 0.95; }
+  .rink .note {
+    margin-top: 10px;
+    display: inline-block;
+    background: var(--white);
+    color: var(--hulk-green-dark);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    padding: 4px 10px;
+    border-radius: 4px;
+  }
+  @media (max-width: 480px) {
+    header h1 { font-size: 44px; }
+    .coaches { grid-template-columns: 1fr; }
+    tbody td, thead th { padding: 10px 8px; font-size: 14px; }
+    tbody td.num { font-size: 18px; }
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="team">Team</div>
+      <h1>HULK</h1>
+      <div class="sub">3v3 Hockey · Ages 7</div>
+    </header>
+
+    <h2>Roster</h2>
+    <table>
+      <thead>
+        <tr>
+          <th class="num">#</th>
+          <th>Player</th>
+          <th>Parent</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td class="num">4</td><td>Lachlan Corbin</td><td class="parent">Havilah</td></tr>
+        <tr><td class="num">6</td><td>Leo Piccola</td><td class="parent">Dominic</td></tr>
+        <tr><td class="num">8</td><td>Hunter Wertz</td><td class="parent">Melissa + Dave</td></tr>
+        <tr><td class="num">10</td><td>Ryder Morrison</td><td class="parent">Adam</td></tr>
+        <tr><td class="num">13</td><td>June Richter</td><td class="parent">CJ + Jackie</td></tr>
+        <tr><td class="num">19</td><td>Remy Dzurenda</td><td class="parent">Michelle + Joe</td></tr>
+        <tr><td class="num">65</td><td>Matthew Martino</td><td class="parent">David</td></tr>
+        <tr><td class="num">67</td><td>Cristian Sismondo</td><td class="parent">Ronnie</td></tr>
+        <tr><td class="num">71</td><td>Paxton Herrle</td><td class="parent">Paul</td></tr>
+        <tr><td class="num">77</td><td>Roman Seftas</td><td class="parent">Nick</td></tr>
+        <tr><td class="num">87</td><td>Luna Cobin</td><td class="parent">Mike</td></tr>
+        <tr><td class="num">96</td><td>Rocco Szymborski</td><td class="parent">Katy</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Coaching Staff</h2>
+    <div class="coaches">
+      <div class="coach"><span class="role">HC</span>CJ Richter</div>
+      <div class="coach"><span class="role">AC</span>Michael Cobin</div>
+      <div class="coach"><span class="role">AC</span>Ronnie Sismondo</div>
+      <div class="coach"><span class="role">AC</span>David Martino</div>
+      <div class="coach"><span class="role">AC</span>Joe Dzurenda</div>
+    </div>
+
+    <div class="rink">
+      <div class="label">Home Rink</div>
+      <div class="name">RMU Island Sports Center</div>
+      <div class="addr">7600 Grand Avenue · Pittsburgh, PA 15225</div>
+      <div class="note">All Games · Olympic Rink</div>
+    </div>
+  </div>
+</body>
+</html>
